@@ -18,8 +18,8 @@ namespace ColorChange
     {
         String day = DateTime.Now.DayOfWeek.ToString(); // Uncomment this line to use the current day of the week
 
+        // Uncomment the line below and comment out the line above to test with a specific day
         //string day = "Sunday"; // Change this to test different days
-
 
         public MainWindow()
         {
@@ -58,6 +58,11 @@ namespace ColorChange
         {
             // Set the initial background color based on the current day
             ChangeColor(sender, e);
+        }
+
+        private void ExitBtn_Click(object sender, RoutedEventArgs e)
+        {
+            this.Close();
         }
     }
 }

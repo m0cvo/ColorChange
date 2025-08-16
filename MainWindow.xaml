@@ -8,5 +8,6 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid Margin="10">
         <Canvas Name="backGround" Width="350" Loaded="backGround_Loaded"></Canvas>
+        <Button x:Name="ExitBtn" Content="Exit" HorizontalAlignment="Left" Margin="595,327,0,0" VerticalAlignment="Top" Height="30" Width="100" Click="ExitBtn_Click"/>
     </Grid>
 </Window>
